@@ -34,12 +34,12 @@ const FXCTASection = () => {
             </p>
             
             <div className="flex flex-wrap justify-center gap-4 mb-16">
-              <Link to="/account-opening">
+              <a href="https://trading.constantcap.com.gh/register" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold px-8">
                   Open FX Account
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
-              </Link>
+              </a>
               <Link to="/contact">
                 <Button size="lg" variant="outline" className="border-border bg-background text-foreground font-semibold hover:bg-background/5 hover:text-foreground">
                   Speak to an Advisor

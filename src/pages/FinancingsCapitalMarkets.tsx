@@ -21,7 +21,7 @@ const FinancingsCapitalMarkets = () => {
           eyebrow="Licensed Primary Dealer"
           title={<>Primary Dealership &amp; <span className="text-accent">Capital Markets</span></>}
           description="Primary-market participation for individuals and institutions, together with capital-raising solutions across debt and equity markets."
-          primaryCta={{ label: 'Open an Investment Account', to: '/account-opening' }}
+          primaryCta={{ label: 'Open an Investment Account', to: 'https://trading.constantcap.com.gh/register' }}
           secondaryCta={{ label: 'Contact Our Team', to: '/contact' }}
           icon={Banknote}
           highlights={['Licensed Primary Dealer', 'Individuals and institutions', 'Government securities', 'Debt and equity offerings']}

@@ -22,7 +22,7 @@ const CapitalMarkets = () => {
           eyebrow="Licensed Primary Dealer"
           title={<>Primary Dealership &amp; <span className="text-accent">Capital Markets</span></>}
           description="Direct participation in Government of Ghana securities for individuals and institutions, alongside tailored debt and equity capital-raising solutions."
-          primaryCta={{ label: 'Open an Investment Account', to: '/account-opening' }}
+          primaryCta={{ label: 'Open an Investment Account', to: 'https://trading.constantcap.com.gh/register' }}
           secondaryCta={{ label: 'Open Primary Portal', to: 'https://auction.constantcap.com.gh' }}
           icon={FileBarChart}
           highlights={['Licensed Primary Dealer', 'Individuals and institutions welcome', 'Government securities access', 'Debt and equity financing']}

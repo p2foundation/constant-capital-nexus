@@ -49,6 +49,15 @@ const PageHero = ({ eyebrow, title, description, primaryCta, secondaryCta, stats
                   >
                     {primaryCta.label} <ArrowRight className="ml-2 h-5 w-5" />
                   </button>
+                ) : primaryCta.to.startsWith('http') ? (
+                  <a
+                    href={primaryCta.to}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-xl bg-accent px-7 py-3.5 font-bold text-accent-foreground shadow-lg shadow-accent/20 transition-all hover:-translate-y-0.5 hover:bg-accent/90"
+                  >
+                    {primaryCta.label} <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
                 ) : (
                   <Link to={primaryCta.to} className="inline-flex items-center justify-center rounded-xl bg-accent px-7 py-3.5 font-bold text-accent-foreground shadow-lg shadow-accent/20 transition-all hover:-translate-y-0.5 hover:bg-accent/90">
                     {primaryCta.label} <ArrowRight className="ml-2 h-5 w-5" />
@@ -64,6 +73,15 @@ const PageHero = ({ eyebrow, title, description, primaryCta, secondaryCta, stats
                   >
                     {secondaryCta.label}
                   </button>
+                ) : secondaryCta.to.startsWith('http') ? (
+                  <a
+                    href={secondaryCta.to}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-xl border border-border px-7 py-3.5 font-bold text-foreground transition-all hover:border-accent hover:text-accent"
+                  >
+                    {secondaryCta.label}
+                  </a>
                 ) : (
                   <Link to={secondaryCta.to} className="inline-flex items-center justify-center rounded-xl border border-border px-7 py-3.5 font-bold text-foreground transition-all hover:border-accent hover:text-accent">
                     {secondaryCta.label}
